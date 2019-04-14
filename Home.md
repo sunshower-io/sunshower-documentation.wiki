@@ -16,6 +16,7 @@ vuepress build
 Run:  
 1. git clean -fd
 1. vuepress build
+1. Ensure a copy of the CNAME file is in the docs directory
 1. git add docs
 1. git commit -am "message"
 1. Submit pull request.  Site will automatically be built upon merging
