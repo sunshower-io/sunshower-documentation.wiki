@@ -1,6 +1,6 @@
 # Getting Started
-1. Install NPM globally if it is not already
-1. Install vuepress: `npm install vuepress -g` or `sudo npm install vuepress -g`
+1. Ensure that npm is installed globally
+1. Install vuepress: `npm install vuepress -g`
 1. Install glob: `npm install glob --save`
 1. Install front-matter: `npm install front-matter --save`
 
